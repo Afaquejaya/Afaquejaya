@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://afaquejaya.github.io">
+  <a href="https://afaquejaya.github.io/?ref=my-github-profile">
     <img src="https://img.shields.io/badge/Portfolio-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/afaque-jaya-5b6311134/">
